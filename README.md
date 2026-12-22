@@ -10,18 +10,18 @@ I'm seeking Summer 2027 internship opportunities in electrical engineering, powe
 
 | Project | Focus | Highlights |
 | --- | --- | --- |
-| [Radial Feeder Lab](https://github.com/cole98ster/radial-feeder-lab) | Power systems / Python | AI-assisted three-phase load-flow study, voltage and thermal screening, distributed PV scenarios, numerical verification |
+| [Radial Feeder Lab](https://github.com/cole98ster/radial-feeder-lab) | Power systems / Python | AI-assisted load flow checked against pandapower, PV hosting capacity by bus, 24-hour operation study |
+| [FPGA Inverter PWM](https://github.com/cole98ster/fpga-inverter-pwm) | Verilog / Power electronics | AI-assisted three-phase sinusoidal PWM with dead time and fault trip, self-checking ModelSim testbench, harmonic analysis |
 | [Smart DC Energy Monitor](https://github.com/cole98ster/smart-energy-monitor) | PCB design / ESP32 | AI-assisted two-layer KiCad prototype, INA219 sensing, current and energy telemetry, fabrication and bench-test package |
-| [UltraSpeaker](https://github.com/cole98ster/ultraspeaker) | Embedded systems / ESP32 | Ultrasonic audio modulation, sensor integration, local web control and an Arduino-to-ESP32 redesign (forked project) |
+| [UltraSpeaker](https://github.com/cole98ster/ultraspeaker) | Embedded systems / ESP32 | Ultrasonic audio modulation, sensor integration, local web control and an Arduino-to-ESP32 redesign (group project with three contributors) |
 | [PC Mode Manager](https://github.com/cole98ster/PC-mode-manager) | Software / Raspberry Pi | PowerShell automation, Python API, event logging and a local dashboard |
 | [MarketPulse](https://github.com/cole98ster/MarketPulse) | Full-stack engineering | TypeScript interface, Node.js backend and Python analytics |
-| [Python Projects](https://github.com/cole98ster/Python_Projects) | Programming / Data analysis | Python and Jupyter-based learning projects |
 
 ### Distribution feeder case study
 
-The synthetic 12.47 kV study compares four operating scenarios. In the peak-demand case, adding 950 kW of distributed PV improves minimum bus voltage from 0.937 to 0.957 p.u. and approximately halves resistive losses. The repository includes the circuit model, sample data, results and seven tests.
+This study of a synthetic 12.47 kV feeder asks how much solar each bus can accept and whether solar fixes low evening voltage. Line ratings set the limit at every bus, from 5.71 MW near the source to 2.13 MW at the weakest bus. Over a 24-hour profile, 950 kW of PV cuts losses by 22%, but four evening hours stay below 0.95 p.u. because demand peaks after solar output has dropped. The solver agrees with pandapower to within 1e-11 p.u.
 
-[See the engineering analysis and reproduce the results](https://github.com/cole98ster/radial-feeder-lab#results)
+[See the engineering analysis and reproduce the results](https://github.com/cole98ster/radial-feeder-lab#hosting-capacity-and-daily-operation)
 
 ## Technical interests and tools
 
